@@ -1,0 +1,13 @@
+displayText [text] - displays [text]
+promptPlayerToVar [var] [prompt] - prompts the user with [prompt] and sets [var] to their answer
+setVarTo [var] [target] - sets [var] to [target]
+varToVar [var] [target] - sets [var] to [target] however target is also another variable
+getVar [var] - pretty straightforward, it displays the value of [var]
+clearSc - clears all text
+wait [time] - waits [time] seconds
+setTitle [title] - sets the title of the tab in cmd to [title]
+setColor [color] - changes the color of the text and/or background to [color] depending on what you put
+pause - pauses until any key is pressed
+exit - closes cmd
+ifVarEq [var] [target] [lines] - checks if [var] equals [target] if not it skips [lines] lines
+batchIn [command] - can run a batch command ( [command] ) if needed like goto, or something else, like changing a variable by one
