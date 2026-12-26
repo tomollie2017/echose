@@ -1,0 +1,4 @@
+displayText Hello There 
+promptPlayerToVar playeranswer typeStuffHere: 
+displayText You Said 
+getVar playeranswer 
