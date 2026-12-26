@@ -1,1 +1,0 @@
-if you want a .ech file to open with the interpreter when clicked, use open with then choose the interpreter and click "always" or "always use"
