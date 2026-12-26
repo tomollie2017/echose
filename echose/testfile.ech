@@ -1,0 +1,7 @@
+displayText hello world
+pause
+cls
+displayText hello world2
+pause
+wait 1
+exit
